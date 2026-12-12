@@ -75,7 +75,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .note p { margin: 0; }
 
 /* Start page cards. */
-.cards { display: grid; gap: .75rem; margin: .5rem 0 0; padding: 0; list-style: none; }
+.content .cards { display: grid; gap: .75rem; margin: .5rem 0 0; padding: 0; list-style: none; }
 .cards a { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 1.1rem 1.25rem; color: var(--text); text-decoration: none; font-weight: 700; }
 .cards a span { display: block; color: var(--muted); font-size: .92rem; font-weight: 400; }
 .cards a:hover { border-color: var(--accent); }
