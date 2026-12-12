@@ -44,6 +44,10 @@ h1 { font-size: clamp(2rem, 6vw, 2.9rem); line-height: 1.2; margin: 0; font-weig
 .tldr li { display: flex; gap: .75rem; align-items: flex-start; color: var(--text); margin: .55rem 0 0; line-height: 1.7; }
 .tldr li span { flex: none; width: 1.7rem; height: 1.7rem; margin-top: .05rem; border-radius: 9px; background: var(--tick); color: var(--accent); display: grid; place-items: center; font-size: .85rem; }
 
+/* A title that comes after the summary instead of on top (child safety). */
+.title { margin: 2.25rem 0 0; }
+.title h1 { font-size: clamp(1.75rem, 5vw, 2.4rem); text-wrap: balance; }
+
 /* Section chips: stay on top while reading. */
 .chips {
   position: sticky; top: 0; z-index: 2;
