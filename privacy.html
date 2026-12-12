@@ -21,6 +21,7 @@
 <li><strong>رسائلك:</strong> الرسائل اللي ترسلها وتستقبلها في المحادثات.</li>
 <li><strong>تفاعلك:</strong> مين تتابع ومين يتابعك، وطلبات المتابعة، والإعجابات وإعادة النشر، ومشاهدات القصص والريلز، وقائمة المقربين، واللي حظرتهم أو كتمتهم، والبلاغات اللي ترسلها.</li>
 <li><strong>إعداداتك:</strong> اختياراتك في الخصوصية والإشعارات وغيرها.</li>
+<li><strong>رمز الإشعارات:</strong> رمز يخص جوالك، ينحفظ مع حسابك عشان نرسل لك الإشعارات. ينحذف إذا سجلت خروجك من الجوال.</li>
 </ul>
 
 <h2 id="ar-2">وش ما نجمع</h2>
@@ -34,7 +35,8 @@
 <p>التطبيق يطلب هذي الصلاحيات بس لما تستخدم الميزة اللي تحتاجها، وتقدر تقفلها من إعدادات جوالك متى ما بغيت:</p>
 <ul>
 <li><strong>الكاميرا والمايكروفون:</strong> عشان تصوّر صور ومقاطع داخل التطبيق.</li>
-<li><strong>الصور والمعرض:</strong> عشان تختار صورة أو مقطع تنشره، أو تحفظ لقطة في جوالك.</li>
+<li><strong>الصور:</strong> تختار الصورة أو المقطع اللي تنشره من منتقي الصور حق جوالك، والتطبيق يشوف اللي اخترته بس، مو معرضك كامل. وإذا حفظت لقطة، تنحفظ في صور جوالك.</li>
+<li><strong>الإشعارات:</strong> عشان نعلمك بالرسائل والإعجابات والردود والمتابعين. تتحكم فيها من إعدادات الإشعارات في التطبيق أو في جوالك.</li>
 </ul>
 
 <h2 id="ar-4">ليش نستخدم بياناتك</h2>
@@ -42,6 +44,7 @@
 <li>عشان نسوي حسابك وندخلك عليه.</li>
 <li>عشان نعرض اللي تنشره للناس اللي اخترتهم، ونوصّل رسائلك لأصحابها.</li>
 <li>عشان نرسل لك رموز تأكيد البريد واستعادة كلمة المرور.</li>
+<li>عشان نرسل لك إشعارات باللي يصير في حسابك، حسب اختياراتك.</li>
 <li>عشان نحمي موج: نراجع البلاغات، ونوقف الحسابات المخالفة.</li>
 </ul>
 <p>ما نبيع بياناتك، وما نؤجرها، وما نعطيها أحد عشان يعلن لك.</p>
@@ -55,7 +58,7 @@
 </ul>
 
 <h2 id="ar-6">وين تنحفظ بياناتك</h2>
-<p>بياناتك محفوظة عند <strong>Supabase</strong>، وهي خدمة سحابية نستخدمها لقاعدة البيانات وحفظ الملفات وتسجيل الدخول. والاتصال بين التطبيق والسيرفر مشفّر. ونستخدم خدمة بريد إلكتروني لإرسال رموز التأكيد بس. هذي الخدمات تتعامل مع بياناتك نيابة عنا ولتشغيل التطبيق بس.</p>
+<p>بياناتك محفوظة عند <strong>Supabase</strong>، وهي خدمة سحابية نستخدمها لقاعدة البيانات وحفظ الملفات وتسجيل الدخول. والاتصال بين التطبيق والسيرفر مشفّر. ونستخدم خدمة بريد إلكتروني لإرسال رموز التأكيد بس. والإشعارات توصل لجوالك عن طريق خدمة الإشعارات من <strong>Expo</strong>، ثم <strong>Firebase Cloud Messaging</strong> من قوقل على أندرويد، أو خدمة Apple على الآيفون، وهذي تستلم رمز جوالك ونص الإشعار بس. هذي الخدمات تتعامل مع بياناتك نيابة عنا ولتشغيل التطبيق بس.</p>
 <p>على جوالك نفسه، التطبيق يحفظ دخولك عشان ما تكتب كلمة المرور كل مرة، ونسخة من بعض البيانات عشان يفتح بسرعة.</p>
 
 <h2 id="ar-7">كم نحتفظ ببياناتك</h2>
@@ -90,6 +93,7 @@
 <li><strong>Your messages:</strong> the messages you send and receive in chats.</li>
 <li><strong>Your activity:</strong> who you follow and who follows you, follow requests, likes and reposts, story and reel views, your close friends list, who you blocked or muted, and reports you send.</li>
 <li><strong>Your settings:</strong> your privacy, notification and other choices.</li>
+<li><strong>Notification token:</strong> a code for your phone, saved with your account so we can send you notifications. It's removed when you sign out on that phone.</li>
 </ul>
 
 <h2 id="en-2">What we don't collect</h2>
@@ -103,7 +107,8 @@
 <p>The app asks for these only when you use the feature that needs them, and you can turn them off in your phone's settings at any time:</p>
 <ul>
 <li><strong>Camera and microphone:</strong> to take photos and videos in the app.</li>
-<li><strong>Photos:</strong> to pick a photo or video to post, or to save a shot to your phone.</li>
+<li><strong>Photos:</strong> you pick the photo or video to post with your phone's photo picker, and the app only sees what you picked, not your whole gallery. Shots you save go to your phone's photos.</li>
+<li><strong>Notifications:</strong> to tell you about messages, likes, replies and new followers. You control them in the app's notification settings or on your phone.</li>
 </ul>
 
 <h2 id="en-4">Why we use your data</h2>
@@ -111,6 +116,7 @@
 <li>To create your account and sign you in.</li>
 <li>To show what you post to the people you chose, and deliver your messages.</li>
 <li>To send you email confirmation and password reset codes.</li>
+<li>To send you notifications about your account, as you chose.</li>
 <li>To keep Mawj safe: we review reports and suspend accounts that break the rules.</li>
 </ul>
 <p>We don't sell your data, rent it, or give it to anyone to advertise to you.</p>
@@ -124,7 +130,7 @@
 </ul>
 
 <h2 id="en-6">Where your data is stored</h2>
-<p>Your data is stored with <strong>Supabase</strong>, a cloud service we use for the database, file storage and sign-in. The connection between the app and the server is encrypted. We use an email service only to send confirmation codes. These services handle your data on our behalf and only to run the app.</p>
+<p>Your data is stored with <strong>Supabase</strong>, a cloud service we use for the database, file storage and sign-in. The connection between the app and the server is encrypted. We use an email service only to send confirmation codes. Notifications reach your phone through <strong>Expo</strong>'s push service, then Google's <strong>Firebase Cloud Messaging</strong> on Android or Apple's push service on iPhone; these receive only your phone's token and the notification text. These services handle your data on our behalf and only to run the app.</p>
 <p>On your phone, the app keeps you signed in so you don't type your password every time, and keeps a copy of some data so it opens quickly.</p>
 
 <h2 id="en-7">How long we keep your data</h2>
